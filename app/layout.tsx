@@ -1,4 +1,3 @@
-import type { Metadata } from 'next'
 import localFont from 'next/font/local'
 import './globals.css'
 import { ReactLenis } from 'lenis/react'
@@ -14,11 +13,6 @@ const clashDisplay = localFont({
   src: '../assets/fonts/ClashDisplay-Variable.woff2',
   variable: '--font-clash-display',
 })
-
-export const metadata: Metadata = {
-  title: 'Hussain Dehgamwala',
-  description: 'Hussain Dehgamwala',
-}
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
