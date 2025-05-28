@@ -3,6 +3,7 @@ import './globals.css'
 import { ReactLenis } from 'lenis/react'
 import { Suspense } from 'react'
 import ToastContainer from '@components/ui/molecules/ToastContainer'
+import { Metadata } from 'next'
 
 const satoshi = localFont({
   src: '../assets/fonts/Satoshi-Variable.woff2',

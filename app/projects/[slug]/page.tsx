@@ -15,6 +15,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${post?.title} | Projects - Hussain Dehgamwala`,
     description: post?.content,
+    openGraph: {
+      title: `${post?.title} | Projects - Hussain Dehgamwala`,
+      description: post?.content,
+      images: [post?.images[0] || 'https://iamhussain.dev/banner.png'],
+      url: `https://iamhussain.dev/projects/${slug}`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${post?.title} | Projects - Hussain Dehgamwala`,
+      description: post?.content,
+      images: [post?.images[0] || ''],
+    },
   }
 }
 
