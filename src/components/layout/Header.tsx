@@ -10,7 +10,6 @@ import { ToggleTheme } from '@components/ui/atoms/ToggleTheme'
 
 export default function Header() {
   const navRef = useRef<HTMLElement>(null)
-  const toggleRef = useRef<HTMLButtonElement>(null)
   const logoRef = useRef<HTMLParagraphElement>(null)
   const maxOriginalWidth = 1280 // Adjust based on your design
   const minWidth = 700

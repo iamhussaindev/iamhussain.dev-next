@@ -3,6 +3,9 @@
 import { Section } from '@components/ui/molecules/Section'
 import { IconBrandLinkedin, IconBrandGithub, IconBrandUpwork, IconBrandInstagram } from '@tabler/icons-react'
 import Link from 'next/link'
+import { initAnalytics } from '@lib/config/firebase'
+import { useEffect } from 'react'
+import { logEvent } from 'firebase/analytics'
 
 const HeroSections = () => {
   const socialLinks = [
@@ -31,6 +34,14 @@ const HeroSections = () => {
       brandColor: '#E1306C',
     },
   ]
+
+  useEffect(() => {
+    initAnalytics().then(analytics => {
+      if (analytics) {
+        logEvent(analytics, 'page_view')
+      }
+    })
+  }, [])
 
   return (
     <Section>

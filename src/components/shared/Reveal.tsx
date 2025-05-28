@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect, useRef, useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import styles from './Reveal.module.scss'
 
 const Reveal = ({
@@ -8,7 +8,6 @@ const Reveal = ({
   delay = 0,
   speed = 'fast',
   translateY = 0,
-  trigger = false,
   style = {},
   className = '',
 }: {
@@ -16,7 +15,6 @@ const Reveal = ({
   delay?: number
   speed?: 'slow' | 'medium' | 'fast'
   translateY?: number | string
-  trigger?: boolean
   style?: React.CSSProperties
   className?: string
 }) => {
