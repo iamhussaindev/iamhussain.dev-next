@@ -1,10 +1,10 @@
 import Page from '@components/ui/templates/Page'
 import { Metadata } from 'next'
-import HeroSections from './HeroSection'
-import Specialties from './Specialties'
 import AboutMe from './AboutMe'
-import ProjectsHighLight from './ProjectsHighLight'
 import Expertise from './Expertise'
+import HeroSections from './HeroSection'
+import ProjectsHighLight from './ProjectsHighLight'
+import Specialties from './Specialties'
 
 export const metadata: Metadata = {
   robots: {

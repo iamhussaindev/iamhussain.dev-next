@@ -1,6 +1,6 @@
-import Marquee from 'react-fast-marquee'
-import { IconSparkles } from '@tabler/icons-react'
 import { Section } from '@components/ui/molecules/Section'
+import { IconSparkles } from '@tabler/icons-react'
+import Marquee from 'react-fast-marquee'
 const Specialties = () => {
   const specialties = ['Websites', 'Mobile Apps', 'UI/UX Design', 'Backend Development', 'Artificial Intelligence', 'Powerful Admin']
 
@@ -13,7 +13,7 @@ const Specialties = () => {
             <div className="pointer-events-none absolute z-10 inset-y-0 left-0 w-1/4 bg-gradient-to-r from-[var(--bg-900)]"></div>
             <div className="pointer-events-none absolute z-10 inset-y-0 right-0 w-1/4 bg-gradient-to-l from-[var(--bg-900)]"></div>
             <Marquee autoFill className="gap-4 flex" speed={60}>
-              {[...specialties].map(specialty => (
+              {specialties.map(specialty => (
                 <div key={specialty} className="text-6xl gap-4 ml-12 flex items-center justify-center font-medium font-clash-display text-[var(--text-primary)]/60">
                   <IconSparkles className="h-8 w-8" />
                   <span className="text-[2rem] md:text-[3rem] gap-4 ml-12 flex items-center justify-center font-medium font-clash-display text-[var(--text-primary)]/60">{specialty}</span>
