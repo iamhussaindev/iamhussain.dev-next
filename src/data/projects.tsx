@@ -398,61 +398,6 @@ export const projects = [
     ),
   },
   {
-    title: 'Web3 Poker Game',
-    images: ['/images/projects/poker.png'],
-    description: 'A poker game built using Next.js, TypeScript, Framer Motion, and Tailwind CSS',
-    content:
-      'A poker game built using Next.js, TypeScript, Framer Motion, and Tailwind CSS. It was built to use and earn crypto currency named CBC coins. It was played using NFT Tokens as Poker Cards',
-    slug: 'web3-poker-game',
-    color: '#deb900',
-    client: 'CBC.network (Opsjet)',
-    techStack: ['Next.js', 'TypeScript', 'Framer Motion', 'Tailwind CSS'],
-    role: 'Front Developer',
-    duration: '3 month',
-    highlight: false,
-    about: () => (
-      <div>
-        <p className="text-md space-y-2 leading-8 text-secondary">
-          A poker game built using Next.js, TypeScript, Framer Motion, and Tailwind CSS. It was built to use and earn crypto currency named CBC coins. It was played using NFT Tokens as Poker Cards
-        </p>
-        <ul className="list-disc list-inside text-md space-y-2 leading-8 text-secondary mt-2">
-          <li>
-            <b>Next.js</b> - A React framework for building server-side rendered (SSR) web applications.
-          </li>
-          <li>
-            <b>TypeScript</b> - A superset of JavaScript that adds static typing.
-          </li>
-          <li>
-            <b>Framer Motion</b> - A library for animating React components.
-          </li>
-          <li>
-            <b>Tailwind CSS</b> - A utility-first CSS framework for rapidly building custom designs.
-          </li>
-          <li>
-            <b>CBC Coins</b> - A crypto currency used to play the poker game.
-          </li>
-        </ul>
-      </div>
-    ),
-  },
-  {
-    title: 'Islamic Calendar',
-    description: 'Islamic / Hijri Calendar, a calendar app for the Dawoodi Bohra Community',
-    content:
-      'Calendar made for islamic community to find the Hijri dates. It follows a different algorithm which is based on sunrise and sunset. It also also integrated events on specific dates related to islamic culture, specifically for Dawoodi Bohra community.',
-    color: '#cc2f5c',
-    gradient: 'linear-gradient(120deg, #f6d365 0%, #fda085 100%)',
-    slug: 'hijri-calendar',
-    screenshots: ['/images/projects/hijri-1.png', '/images/projects/hijri-2.png', '/images/projects/hijri-3.png'],
-    images: ['/images/projects/hijri-1.png'],
-    year: 2023,
-    techStack: ['React', 'Next.js', 'Tailwind CSS', 'TypeScript'],
-    role: 'Full Stack Developer',
-    client: 'Community Project',
-    duration: '1 Week',
-  },
-
-  {
     title: 'Netflix Redesign',
     description: 'Redesigned Netflix with a new UI/UX',
     content:

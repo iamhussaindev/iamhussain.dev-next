@@ -1,11 +1,11 @@
 'use client'
 
 import { Section } from '@components/ui/molecules/Section'
-import { IconBrandLinkedin, IconBrandGithub, IconBrandUpwork, IconBrandInstagram } from '@tabler/icons-react'
-import Link from 'next/link'
 import { initAnalytics } from '@lib/config/firebase'
-import { useEffect } from 'react'
+import { IconBrandGithub, IconBrandLinkedin } from '@tabler/icons-react'
 import { logEvent } from 'firebase/analytics'
+import Link from 'next/link'
+import { useEffect } from 'react'
 
 const HeroSections = () => {
   const socialLinks = [
@@ -20,18 +20,6 @@ const HeroSections = () => {
       url: 'https://github.com/iamhussaindev',
       icon: <IconBrandGithub />,
       brandColor: '#181717',
-    },
-    {
-      name: 'Upwork',
-      url: 'https://www.upwork.com/freelancers/~01495b511d737891f4?mp_source=share',
-      icon: <IconBrandUpwork />,
-      brandColor: '#6FDA44',
-    },
-    {
-      name: 'Instagram',
-      url: 'https://instagram.com/being.hussy',
-      icon: <IconBrandInstagram />,
-      brandColor: '#E1306C',
     },
   ]
 

@@ -1,10 +1,10 @@
 'use client'
 
-import { Section } from '@components/ui/molecules/Section'
 import Subtitle from '@components/ui/atoms/Subtitle'
 import Title from '@components/ui/atoms/Title'
+import { Section } from '@components/ui/molecules/Section'
 import { skillIcons } from '@data/skills'
-import { IconCode, IconDeviceMobileCode, IconServerBolt, IconSparkles, IconChevronUp } from '@tabler/icons-react'
+import { IconChevronUp, IconCode, IconDeviceMobileCode, IconServerBolt, IconSparkles } from '@tabler/icons-react'
 import { useState } from 'react'
 import Marquee from 'react-fast-marquee'
 

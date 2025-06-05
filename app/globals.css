@@ -50,7 +50,7 @@
   --text-primary: #f6f7ff;
   --text-secondary: #a9a9bd;
   --text-inverse: #0b0b0d;
-  --highlight: #23daca;
+  --highlight: #f26419;
   --bg-600: #2c2c35;
   --bg-700: #1e1e27;
   --bg-800: #111116;
@@ -96,6 +96,38 @@
 
 ::view-transition-group(root) {
   transition: none;
+}
+
+.cursor,
+.cursor-tail {
+  opacity: 0;
+}
+
+.cursor {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  min-height: 24px;
+  min-width: 24px;
+  mix-blend-mode: difference;
+  background-image: url('/c.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: 1000;
+  transition: width 0.3s ease-in-out, height 0.3s ease-in-out, min-width 0.3s ease-in-out, min-height 0.3s ease-in-out;
+  transition-delay: 0.1s;
+
+  &.big {
+    background-image: none;
+    background-color: #fff;
+    mix-blend-mode: difference;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    min-width: 26px;
+    min-height: 26px;
+  }
 }
 
 

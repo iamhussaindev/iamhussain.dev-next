@@ -1,9 +1,10 @@
-import localFont from 'next/font/local'
-import './globals.css'
-import { ReactLenis } from 'lenis/react'
-import { Suspense } from 'react'
+import Cursor from '@components/ui/atoms/Cursor'
 import ToastContainer from '@components/ui/molecules/ToastContainer'
+import { ReactLenis } from 'lenis/react'
 import { Metadata } from 'next'
+import localFont from 'next/font/local'
+import { Suspense } from 'react'
+import './globals.css'
 
 const satoshi = localFont({
   src: '../assets/fonts/Satoshi-Variable.woff2',
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body suppressHydrationWarning className={`${satoshi.variable} ${clashDisplay.variable} relative`}>
         <ReactLenis root>
+          <Cursor />
           <Suspense fallback={<div>Loading...</div>}>
             <ToastContainer />
             {children}
